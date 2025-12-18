@@ -1,6 +1,6 @@
-# Credit Card Statement Parser Assignment(SURE FINANCE) 
+# Credit Card Statement Parser
 
-Parser for extracting info from credit card statement PDFs. Supports 5 major Indian banks.
+Parser for extracting info from credit card statement PDFs.
 
 ## Setup
 
@@ -10,21 +10,34 @@ pip install -r requirements.txt
 
 ## Usage
 
+CLI:
 ```bash
 python main.py <path_to_pdf>
 ```
 
-# Supported Banks
+Web App:
+```bash
+# Backend (port 5001)
+cd backend
+npm install
+npm start
+
+# Frontend (port 3000)
+cd frontend
+npm install
+npm start
+```
+
+## Supported Banks
 
 - HDFC Bank
 - ICICI Bank
-- SBI (State Bank of India)
+- SBI
 - Axis Bank
 - Kotak Mahindra Bank
 
 ## Data Extracted
 
-Each parser extracts:
 1. Card last 4 digits
 2. Billing cycle
 3. Total amount due
