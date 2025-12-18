@@ -16,13 +16,14 @@ python main.py <path_to_pdf>
 ```
 
 Web App:
-```bash
 # Backend (port 5001)
+```bash
 cd backend
 npm install
 npm start
-
+```
 # Frontend (port 3000)
+```bash
 cd frontend
 npm install
 npm start
